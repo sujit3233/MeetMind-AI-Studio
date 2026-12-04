@@ -49,3 +49,7 @@ In Studio, choose Recording language (Auto, English, Hindi, Marathi) and AI note
 ## Transcription quality update
 
 Recording language and optional context terms guide Whisper; moderate DC removal and gain are applied only to the inference copy. Retry transcription reprocesses saved audio into a separate review draft; AI correction drafts use Gemma and cannot recover misheard speech. Review against audio and manually copy verified text to the transcript. Both actions consume quota. Raw audio and original transcript remain unchanged until the user edits them. Accuracy improvement must be measured with real samples.
+
+## Study workspace update (2.3)
+
+About includes both co-developers. Capture buttons open Google Meet or Zoom in a new tab and prepare the capture source; YouTube opens the official site and the transcript workspace for manually imported captions. Recording no longer requires a separate permission checkbox; obtain participant permission before starting or importing. Browser microphone and tab-sharing prompts still apply. Cloud AI processing remains opt-in. Smart notes have expanded templates and source-grounded instructions. Study quiz generates up to five four-option questions from the transcript in the selected output language; scoring and explanations are local, and quiz state is saved per session. Review generated answers; model output is not independently fact-checked. AI generation uses the existing free quota; opening provider sites does not automatically join or record meetings.
