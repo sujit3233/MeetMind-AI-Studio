@@ -61,3 +61,5 @@ Separate hash routes for Studio, Live Transcript, Smart Notes, Ask, Quiz, My Not
 ## Productivity update (3.0)
 
 Adds Action Items, Flashcards, Concept Map, Translation, Activity and Settings workspaces. AI outputs are generated on demand using the existing Ask endpoint and selected language, and must be reviewed. Chat history is local and the previous turn supplies limited context. Word/TXT export and browser Print/Save as PDF are available in Settings. Text backups restore as new copies; audio must be exported separately and quiz/task state is not restored. The PWA caches static shell files only, never AI requests; installation depends on browser. Local profiles are not real cloud authentication. Speaker diarization and cloud login remain future work. No new paid service or quota limit is introduced.
+
+Follow-up: appearance now resolves the system theme, local profile photos and session notifications are available, and productivity tools use a dedicated validated API operation. Backups contain text only. The concept map is a visual overview, not automatic speaker identification. Browser and live-model verification are still required.
