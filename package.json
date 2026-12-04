@@ -1,1 +1,0 @@
-{"name":"meetmind-ai","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js","build":"node build.js","dev":"node tests/preview.js"},"engines":{"node":">=22"}}
