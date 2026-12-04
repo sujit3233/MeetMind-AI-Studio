@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 160 1000 1000" width="512" height="512" role="img" aria-label="MeetMind AI logo">
+  <defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="160" y1="640" x2="1085" y2="680">
+      <stop stop-color="#64b6ff"/><stop offset=".25" stop-color="#3559da"/><stop offset=".52" stop-color="#21156b"/><stop offset=".8" stop-color="#6225de"/><stop offset="1" stop-color="#c36afa"/>
+    </linearGradient>
+    <linearGradient id="ribbon" gradientUnits="userSpaceOnUse" x1="210" y1="390" x2="1000" y2="635">
+      <stop stop-color="#8ccaff"/><stop offset=".22" stop-color="#5489f2"/><stop offset=".48" stop-color="#6750f2"/><stop offset=".72" stop-color="#8240f2"/><stop offset="1" stop-color="#d66ef5"/>
+    </linearGradient>
+    <linearGradient id="left" gradientUnits="userSpaceOnUse" x1="160" y1="700" x2="440" y2="840">
+      <stop stop-color="#6cbaff"/><stop offset=".35" stop-color="#406de7"/><stop offset=".77" stop-color="#654ae8"/><stop offset="1" stop-color="#9169fa"/>
+    </linearGradient>
+    <linearGradient id="right" gradientUnits="userSpaceOnUse" x1="800" y1="620" x2="1060" y2="980">
+      <stop stop-color="#4921c7"/><stop offset=".48" stop-color="#762cf3"/><stop offset="1" stop-color="#d383fd"/>
+    </linearGradient>
+    <radialGradient id="well" gradientUnits="userSpaceOnUse" cx="620" cy="970" r="380" gradientTransform="matrix(1 0 0 1.1 0 -100)">
+      <stop stop-color="#293b93"/><stop offset=".65" stop-color="#24166f"/><stop offset="1" stop-color="#180d50"/>
+    </radialGradient>
+    <radialGradient id="blueLight" gradientUnits="userSpaceOnUse" cx="235" cy="365" r="390" gradientTransform="matrix(1 0 0 .78 0 80)">
+      <stop stop-color="#e3faff" stop-opacity=".95"/><stop offset=".2" stop-color="#bce5ff" stop-opacity=".55"/><stop offset=".57" stop-color="#a0ccff" stop-opacity=".08"/><stop offset="1" stop-color="#a0ccff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkLight" gradientUnits="userSpaceOnUse" cx="994" cy="344" r="340">
+      <stop stop-color="#f1caff" stop-opacity=".85"/><stop offset=".4" stop-color="#d99aff" stop-opacity=".24"/><stop offset="1" stop-color="#d99aff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="foldLight" gradientUnits="userSpaceOnUse" cx="610" cy="710" r="330" gradientTransform="matrix(1 0 0 .6 0 282)">
+      <stop stop-color="#e4d4ff" stop-opacity=".95"/><stop offset=".28" stop-color="#c7a1ff" stop-opacity=".5"/><stop offset=".7" stop-color="#ab8bff" stop-opacity=".05"/><stop offset="1" stop-color="#ab8bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftGlow" gradientUnits="userSpaceOnUse" cx="270" cy="1010" r="330">
+      <stop stop-color="#bdedff" stop-opacity=".9"/><stop offset=".4" stop-color="#91c9ff" stop-opacity=".24"/><stop offset="1" stop-color="#91c9ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightGlow" gradientUnits="userSpaceOnUse" cx="975" cy="1000" r="300">
+      <stop stop-color="#f5c4ff" stop-opacity=".8"/><stop offset=".38" stop-color="#cd95ff" stop-opacity=".3"/><stop offset="1" stop-color="#cd95ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="150" y1="390" x2="1070" y2="950">
+      <stop stop-color="#d8f4ff"/><stop offset=".28" stop-color="#8ab8ff"/><stop offset=".53" stop-color="#b2a3ff"/><stop offset=".76" stop-color="#e4b1ff"/><stop offset="1" stop-color="#a76afa"/>
+    </linearGradient>
+    <linearGradient id="foldRim" gradientUnits="userSpaceOnUse" x1="170" y1="520" x2="1070" y2="540">
+      <stop stop-color="#a6d4ff" stop-opacity=".12"/><stop offset=".31" stop-color="#d1ceff" stop-opacity=".6"/><stop offset=".5" stop-color="#fff1ff"/><stop offset=".74" stop-color="#e2b3ff" stop-opacity=".62"/><stop offset="1" stop-color="#e9a9ff" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0" y1="0" x2=".12" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f4c5ff"/><stop offset=".23" stop-color="#cd96f8"/><stop offset=".65" stop-color="#a18bee"/><stop offset="1" stop-color="#9acaff"/>
+    </linearGradient>
+    <linearGradient id="barRim" x1="0" y1="0" x2=".6" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff1ff"/><stop offset=".45" stop-color="#dfb4ff"/><stop offset="1" stop-color="#d5e7ff"/>
+    </linearGradient>
+    <path id="silhouette" d="M160 488 C160 375 234 294 337 294 C419 294 475 350 536 410 L587 464 Q620 497 654 465 L708 411 C773 348 822 294 906 294 C1009 294 1084 374 1084 488 L1084 845 C1084 953 1005 1032 901 1032 C815 1032 767 982 712 976 C673 971 650 991 621 991 C592 991 565 971 529 976 C472 982 425 1032 339 1032 C235 1032 160 954 160 848 Z"/>
+    <path id="topFold" d="M173 488 C173 385 245 307 337 307 C414 307 468 357 529 416 L581 469 Q620 508 660 469 L715 415 C774 357 829 307 906 307 C998 307 1071 385 1071 488 L1071 575 C1062 521 1034 498 990 503 C911 512 798 603 709 665 Q621 735 534 674 C432 602 329 512 252 504 C210 500 183 522 173 571 Z"/>
+    <path id="leftLobe" d="M174 575 C174 526 204 503 246 503 C320 502 416 580 482 634 C411 657 397 732 388 825 C381 917 383 965 337 993 C268 1034 174 966 174 850 Z"/>
+    <path id="rightLobe" d="M768 623 C841 570 927 505 990 502 C1036 500 1071 524 1071 576 L1071 850 C1071 966 981 1034 908 994 C859 968 848 920 844 825 C839 735 815 655 768 623 Z"/>
+    <clipPath id="clip"><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#silhouette"/></clipPath>
+  </defs>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#silhouette" fill="url(#base)"/>
+  <g clip-path="url(#clip)">
+    <path d="M326 1006 Q391 912 394 819 Q402 679 497 628 Q617 563 753 622 Q837 664 844 820 Q852 948 916 1006 Q816 1011 739 978 Q708 964 668 979 Q621 1004 575 979 Q536 964 501 979 Q417 1020 326 1006Z" fill="url(#well)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#leftLobe" fill="url(#left)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#leftLobe" fill="url(#leftGlow)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#rightLobe" fill="url(#right)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#rightLobe" fill="url(#rightGlow)"/>
+    <path d="M175 848 Q238 753 336 716 Q398 692 438 664 Q402 732 388 825 Q383 958 337 993 Q267 1034 175 918 Z" fill="url(#leftGlow)" opacity=".35"/>
+    <path d="M838 772 Q887 876 969 916 Q1024 944 1071 916 Q1042 1007 943 1005 Q863 1003 849 889 Z" fill="url(#rightGlow)" opacity=".45"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#topFold" fill="url(#ribbon)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#topFold" fill="url(#blueLight)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#topFold" fill="url(#pinkLight)"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#topFold" fill="url(#foldLight)"/>
+    <path d="M173 488 C173 385 245 307 337 307 C400 307 447 344 479 374 C412 328 341 327 287 351 C226 380 188 435 174 510 Z" fill="#e4f5ff" opacity=".22"/>
+    <path d="M173 571 C183 522 210 500 252 504 C329 512 432 602 534 674 Q621 735 709 665 C798 603 911 512 990 503 C1034 498 1062 521 1071 575" fill="none" stroke="url(#foldRim)" stroke-width="3.2"/>
+    <path d="M174 575 L174 850 C174 966 268 1034 337 993 C383 965 381 917 388 825 C397 732 411 657 482 634" fill="none" stroke="#b8e5ff" stroke-opacity=".42" stroke-width="2"/>
+    <path d="M768 623 C815 655 839 735 844 825 C848 920 859 968 908 994 C981 1034 1071 966 1071 850 L1071 576" fill="none" stroke="#e8b9ff" stroke-opacity=".43" stroke-width="2"/>
+    <g fill="url(#bars)" stroke="url(#barRim)" stroke-width="2.5">
+      <rect x="454" y="807" width="40" height="90" rx="20"/>
+      <rect x="523" y="767" width="44" height="166" rx="22"/>
+      <rect x="598" y="724" width="44" height="253" rx="22"/>
+      <rect x="672" y="767" width="44" height="166" rx="22"/>
+      <rect x="746" y="807" width="40" height="90" rx="20"/>
+    </g>
+  </g>
+  <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#silhouette" fill="none" stroke="url(#rim)" stroke-width="2.8"/>
+  <path d="M174 490 C174 385 245 307 337 307 C419 307 473 361 529 416 L581 469 Q620 508 660 469 L715 415 C774 357 829 307 906 307 C998 307 1071 385 1071 488" fill="none" stroke="url(#rim)" stroke-opacity=".65" stroke-width="2.5"/>
+</svg>
