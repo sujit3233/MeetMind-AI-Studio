@@ -41,3 +41,7 @@ Open the meeting in desktop Chrome or Edge, then open MeetMind in another tab. S
 ## Updating the deployed project
 
 If the existing Pages project is linked to MeetMind-AI-Studio, committing the updated files to main triggers a new deployment when automatic deployments are enabled. Keep build command `npm run build`, output `dist`, root blank. Existing production AI and D1 bindings remain attached to the Pages project. If they were never configured, follow steps 4–7 above. Do not publish API tokens or secrets.
+
+## Multilingual support (2.1)
+
+In Studio, choose Recording language (Auto, English, Hindi, Marathi) and AI notes & answers language (English, Hindi, Marathi). Auto lets Whisper detect language per chunk; mixed-language accuracy may vary. Explicit language applies to subsequent transcription chunks. Previously processed chunks are not automatically retranscribed. Output language controls Gemma notes and Q&A independently. Preferences are saved with each session; the UI itself remains English. Review model output for accuracy.
