@@ -57,3 +57,7 @@ About includes both co-developers. Capture buttons open Google Meet or Zoom in a
 ## Focused workspace update
 
 Separate hash routes for Studio, Live Transcript, Smart Notes, Ask, Quiz, My Notes, Bookmarks and AI Insights. Shared session controls preserve the current local session; use the session picker to switch saved sessions. AI Insights displays local session readiness and generates an optional source-grounded brief using the existing Ask endpoint. No new AI calls occur automatically. Existing Cloudflare settings and browser storage are unchanged.
+
+## Productivity update (3.0)
+
+Adds Action Items, Flashcards, Concept Map, Translation, Activity and Settings workspaces. AI outputs are generated on demand using the existing Ask endpoint and selected language, and must be reviewed. Chat history is local and the previous turn supplies limited context. Word/TXT export and browser Print/Save as PDF are available in Settings. Text backups restore as new copies; audio must be exported separately and quiz/task state is not restored. The PWA caches static shell files only, never AI requests; installation depends on browser. Local profiles are not real cloud authentication. Speaker diarization and cloud login remain future work. No new paid service or quota limit is introduced.
