@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {pageFor,pages} from '../public/workspaces.js';
+test('independent workspace routes and fallback',()=>{for(const p of Object.keys(pages))assert.equal(pageFor('#'+p),p);assert.equal(pageFor('#unknown'),'home');assert.equal(pageFor('#__proto__'),'home');assert.equal(new Set(Object.values(pages).map(p=>p[1])).size,Object.keys(pages).length);});

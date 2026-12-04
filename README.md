@@ -53,3 +53,7 @@ Recording language and optional context terms guide Whisper; moderate DC removal
 ## Study workspace update (2.3)
 
 About includes both co-developers. Capture buttons open Google Meet or Zoom in a new tab and prepare the capture source; YouTube opens the official site and the transcript workspace for manually imported captions. Recording no longer requires a separate permission checkbox; obtain participant permission before starting or importing. Browser microphone and tab-sharing prompts still apply. Cloud AI processing remains opt-in. Smart notes have expanded templates and source-grounded instructions. Study quiz generates up to five four-option questions from the transcript in the selected output language; scoring and explanations are local, and quiz state is saved per session. Review generated answers; model output is not independently fact-checked. AI generation uses the existing free quota; opening provider sites does not automatically join or record meetings.
+
+## Focused workspace update
+
+Separate hash routes for Studio, Live Transcript, Smart Notes, Ask, Quiz, My Notes, Bookmarks and AI Insights. Shared session controls preserve the current local session; use the session picker to switch saved sessions. AI Insights displays local session readiness and generates an optional source-grounded brief using the existing Ask endpoint. No new AI calls occur automatically. Existing Cloudflare settings and browser storage are unchanged.
