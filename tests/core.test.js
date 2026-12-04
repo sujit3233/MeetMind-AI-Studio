@@ -35,3 +35,5 @@ test('notes request contains improved source-grounded instructions',async()=>{le
 
 test('usage logging no longer enforces custom daily caps',async()=>{let sql,args;const db={prepare:q=>{sql=q;return {bind:(...a)=>{args=a;return {run:async()=>({meta:{changes:1}})};}};}};assert.equal(await reserve(db,'2026-12-04','client',9000),true);assert.match(sql,/VALUES/);assert.doesNotMatch(sql,/SUM|WHERE/);assert.equal(args[3],9000);});
 test('provider free allocation exhaustion returns 429',async()=>{const r=await onRequest({request:req({op:'transcribe',audio}),env:{...env,AI:{run:()=>{throw Error('3036: daily free allocation exhausted');}}}});assert.equal(r.status,429);assert.match((await r.json()).error,/5:30 AM IST/);});
+
+test('section notes use bounded intermediate generation',async()=>{let input;const r=await onRequest({request:req({op:'notes',text:'[S1] Discussed testing',question:'',template:'Meeting notes — section'}),env:{...env,AI:{run:async(model,data)=>{input=data;return {response:'section notes'};}}}});assert.equal(r.status,200);assert.equal(input.max_tokens,800);assert.match(input.messages[0].content,/ONLY this section/);});
