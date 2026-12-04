@@ -45,3 +45,7 @@ If the existing Pages project is linked to MeetMind-AI-Studio, committing the up
 ## Multilingual support (2.1)
 
 In Studio, choose Recording language (Auto, English, Hindi, Marathi) and AI notes & answers language (English, Hindi, Marathi). Auto lets Whisper detect language per chunk; mixed-language accuracy may vary. Explicit language applies to subsequent transcription chunks. Previously processed chunks are not automatically retranscribed. Output language controls Gemma notes and Q&A independently. Preferences are saved with each session; the UI itself remains English. Review model output for accuracy.
+
+## Transcription quality update
+
+Recording language and optional context terms guide Whisper; moderate DC removal and gain are applied only to the inference copy. Retry transcription reprocesses saved audio into a separate review draft; AI correction drafts use Gemma and cannot recover misheard speech. Review against audio and manually copy verified text to the transcript. Both actions consume quota. Raw audio and original transcript remain unchanged until the user edits them. Accuracy improvement must be measured with real samples.
