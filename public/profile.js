@@ -8,3 +8,7 @@ export async function unlockProfile(id,pin){const p=profiles().find(x=>x.id===id
 export function activate(p){sessionStorage.setItem(ACTIVE,p.id);}
 export function activeProfile(){return profiles().find(p=>p.id===sessionStorage.getItem(ACTIVE))||null;}
 export function signOut(){sessionStorage.removeItem(ACTIVE);}
+
+const AI_PREF='meetmind.auto-ai.v1.';
+export function readAIPreference(id,storage=localStorage){if(!id)return null;try{const value=storage.getItem(AI_PREF+id);return value==='on'?true:value==='off'?false:null;}catch{return null;}}
+export function writeAIPreference(id,enabled,storage=localStorage){if(!id||typeof enabled!=='boolean')return false;try{storage.setItem(AI_PREF+id,enabled?'on':'off');return true;}catch{return false;}}
