@@ -1,7 +1,0 @@
-export const RATE=16000, CHUNK=RATE*30;
-export function formatTime(s){s=Math.max(0,Math.floor(s||0));return [Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(x=>String(x).padStart(2,'0')).join(':');}
-export function resample(input,from,to=RATE){if(from===to)return new Float32Array(input);const n=Math.floor(input.length*to/from),out=new Float32Array(n);for(let i=0;i<n;i++){const a=Math.floor(i*from/to),b=Math.max(a+1,Math.floor((i+1)*from/to));let v=0;for(let j=a;j<Math.min(b,input.length);j++)v+=input[j];out[i]=v/Math.max(1,Math.min(b,input.length)-a);}return out;}
-export function pcm(input){return Int16Array.from(input,x=>Math.round(Math.max(-1,Math.min(1,x))*32767));}
-export function wav(parts){const len=parts.reduce((a,b)=>a+b.length,0),buf=new ArrayBuffer(44+len*2),v=new DataView(buf);const tag=(o,s)=>[...s].forEach((c,i)=>v.setUint8(o+i,c.charCodeAt(0)));tag(0,'RIFF');v.setUint32(4,36+len*2,true);tag(8,'WAVE');tag(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,RATE,true);v.setUint32(28,RATE*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);tag(36,'data');v.setUint32(40,len*2,true);let i=44;for(const p of parts)for(const x of p){v.setInt16(i,x,true);i+=2;}return new Uint8Array(buf);}
-export function base64(bytes){let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(s);}
-export function safeName(s){return (s||'meetmind').replace(/[^\p{L}\p{N}._-]+/gu,'-').slice(0,75)||'meetmind';}
