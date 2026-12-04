@@ -8,3 +8,6 @@ export function splitUtf8(text,max=18000){const encoder=new TextEncoder(),parts=
 export function shouldAutoFinish({enabled,cloud,consent,storageFailed,hasAudio}){return Boolean(enabled&&cloud&&consent&&!storageFailed&&hasAudio);}
 
 export function recordingError(error,stage){const name=error?.name||'';if(name==='NotAllowedError')return stage+': permission denied or cancelled. Allow microphone / tab audio in the browser and try again.';if(name==='NotFoundError')return stage+': no compatible audio source found. Check the microphone or meeting tab.';if(name==='NotReadableError'||name==='AbortError')return stage+': audio device could not be opened. Check browser and operating-system permissions.';if(name==='InvalidStateError')return stage+': return to the MeetMind tab and click Start recording again.';return stage+': '+(error?.message||String(error));}
+
+// Presentation only: retain original evidence in storage, and remove explicit segment tags from clean views.
+export function cleanReferences(value){return String(value??'').replace(/[ \t]*\[\s*S\d+(?:\s*(?:\||,|;|–|-)\s*(?:S\d+|\d{1,3}:\d{2}(?::\d{2})?))*\s*\][ \t]*/gi,(match,offset,whole)=>{const before=whole[offset-1],after=whole[offset+match.length];return before&&after&&!/[\s([{]/.test(before)&&!/[\s.,;:!?)}\]]/.test(after)?' ':'';}).split('\n').map(line=>line.trimEnd()).join('\n').trim();}
