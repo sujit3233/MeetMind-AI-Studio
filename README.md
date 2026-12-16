@@ -101,6 +101,10 @@ For Google Meet or Zoom web, use desktop Chrome or Edge and select the meeting t
 
 See [TEST_REPORT.md](TEST_REPORT.md) for historical automated checks, known verification gaps and the manual acceptance checklist. Current deployed-browser behavior, real model accuracy and performance should be measured before making claims.
 
+## Community and licensing
+
+The source is publicly visible; an open-source license is pending approval by the relevant rights holders. Feedback and issue reports are welcome. See [contributor guidance](CONTRIBUTING.md), [community guidelines](CODE_OF_CONDUCT.md), [security reporting](SECURITY.md) and the [open-source readiness roadmap](docs/OPEN_SOURCE_ROADMAP.md).
+
 ## Developers
 
 - Sujit Moharkar
